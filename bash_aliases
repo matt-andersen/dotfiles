@@ -1,5 +1,7 @@
 # General aliases
 alias ll='ls -alF'
+alias sai='sudo apt install'
+alias sar='sudo apt remove'
 alias pra='pre-commit run --all-files'
 alias hg='history | grep'
 
