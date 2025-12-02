@@ -1,5 +1,7 @@
-# Other aliases
-alias ll='ls -l'
+# General aliases
+alias ll='ls -alF'
+alias pra='pre-commit run --all-files'
+alias hg='history | grep'
 
 # Git aliases
 alias gst='git status'
@@ -9,6 +11,9 @@ alias gco='git checkout'
 alias gpo='git push origin'
 alias gpl='git pull'
 alias gfk='git reset HEAD --hard && git clean -fd'
+
+# Docker aliases
+alias dc='docker compose'
 
 # Homebrew
 eval "$(/opt/homebrew/bin/brew shellenv)"
